@@ -6,37 +6,30 @@ A turn-based, two-player strategy card game written in C++, featuring object-ori
 
 Inspired by popular trading card games, the project features a rule-based combat system in which two players strategically deploy creatures, cast spells and manage resources to defeat their opponent.
 
+
 ## Key Features
 
-Two-player, turn-based gameplay
+- Two-player, turn-based gameplay
 
-Lane-based combat system with 28 board slots
+- Lane-based combat system with 28 board slots
 
-Creature and spell cards with unique abilities
+- Creature and spell cards with unique abilities
 
-Mana, health and deck management
+- Interactive command-line interface with ASCII visualization
 
-Graveyard and creature resurrection mechanics
-
-Configuration-driven game initialization
-
-Interactive command-line interface with ASCII visualization
-
-Command validation and error handling
+- Command validation and error handling
+  
 
 ## Technologies and Concepts
 
-C++
+- C++
 
-Object-oriented programming
+- Object-oriented programming
 
-Inheritance and encapsulation
+- Inheritance and encapsulation
 
-Game state management
+- File I/O and string parsing
 
-File I/O and string parsing
-
-Git and GitLab
 
 ## Project Background
 
