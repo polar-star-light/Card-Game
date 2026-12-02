@@ -6,7 +6,7 @@ A turn-based, two-player strategy card game written in C++, featuring object-ori
 
 Inspired by popular trading card games, the project features a rule-based combat system in which two players strategically deploy creatures, cast spells and manage resources to defeat their opponent.
 
-Key Features
+## Key Features
 
 Two-player, turn-based gameplay
 
@@ -24,7 +24,7 @@ Interactive command-line interface with ASCII visualization
 
 Command validation and error handling
 
-Technologies and Concepts
+## Technologies and Concepts
 
 C++
 
@@ -38,6 +38,6 @@ File I/O and string parsing
 
 Git and GitLab
 
-Project Background
+## Project Background
 
 Developed collaboratively in a team of three as a university software development project in 2025.
