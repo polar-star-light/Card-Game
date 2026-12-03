@@ -38,6 +38,7 @@ Developed collaboratively in a team of three as a university software developmen
 
 ## Example Gameplay Preview
 
+```text
 =========================================================================================
 Welcome to Magical OOPerations. Are you ready to OOPtimize your strategy?
 =========================================================================================
@@ -91,3 +92,4 @@ Mana: 7 / 7
 Remaining Deck: 2 card(s)
 Graveyard Size: 0 card(s)
 =========================================================================================
+```
