@@ -20,7 +20,7 @@ Inspired by popular trading card games, the project features a rule-based combat
 - Command validation and error handling
   
 
-## Technologies and Concepts
+## Learned Technologies and Concepts
 
 - C++
 
