@@ -36,6 +36,81 @@ Inspired by popular trading card games, the project features a rule-based combat
 Developed collaboratively in a team of three as a university software development project in 2025.
 
 
+## System Requirements
+
+The game is designed to run in a Linux (Ubuntu) environment and requires the following:
+
+- Clang C++ compiler (`clang++`) with C++20 support
+- GNU Make
+- Git (for cloning the repository)
+
+Running on Windows is possible with Windows Subsystem for Linux (WSL).
+
+
+### Installing Dependencies
+
+On Ubuntu and other Debian-based systems, the required dependencies can be installed using:
+
+```bash
+sudo apt update
+sudo apt install clang make git
+```
+
+
+## Installation and Running
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/Strategy-Card-Game.git
+cd Strategy-Card-Game
+```
+
+### 2. Build and Run the Game
+
+```bash
+make run
+```
+
+The provided Makefile automatically creates the required configuration
+files, compiles the source code, and launches the game.
+
+
+## Rules of the Game
+
+The goal of the game is to defeat the opponent by reducing their health points to zero. 
+Each player has their own deck, hand cards, mana pool and graveyard. The game board consists of seven lanes, with a Field Zone and a Battle Zone for each player. 
+
+### Cards and Mana
+
+- Creature cards: Have attack points, health points and optional special abilities.
+- Spell cards: Provide immediate effects, such as damaging or healing creatures.
+- Mana: Required to play cards. The mana pool increases and refills at the beginning of every odd-numbered round.
+
+### Round Phases
+
+Each round consists of two phases:
+
+1. Setup Phase: The attacker and defender take turns playing cards, casting spells and moving creatures from the Field Zone into the Battle Zone. Newly placed creatures normally cannot enter battle until the next round.
+
+2. Battle Phase: Combat takes place automatically. Creatures fight against opposing creatures in the same lane. If a lane is undefended, the attacker deals damage directly to the opponent.
+
+Defeated creatures are moved to the graveyard, while surviving creatures return to the Field Zone. The next round begins.
+
+### Winning
+
+A player wins if:
+
+- The opponent's health reaches zero or below.
+- The opponent cannot draw another card.
+- They have more health remaining when the maximum number of rounds is exceeded.
+
+The game can also end in a tie.
+
+### Game Commands
+
+Enter `help` during the game to display all available commands and their usage.
+
 ## Example Gameplay Preview
 
 ```text
