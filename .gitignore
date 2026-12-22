@@ -1,0 +1,13 @@
+/build/
+/a2
+/testreport.html
+/valgrind_logs
+/.idea/
+/.vscode/
+
+
+*.o
+*.d
+/configs/
+
+
