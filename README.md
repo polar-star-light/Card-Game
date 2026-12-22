@@ -33,7 +33,10 @@ Inspired by popular trading card games, the project features a rule-based combat
 
 ## Project Background
 
-Developed collaboratively in a team of three as a university software development project in 2025.
+Developed collaboratively in a team of three as a university software development project in 2025. 
+
+My primary contributions focused on player management, game board logic and combat mechanics. 
+These components were developed in collaboration with my teammates.
 
 
 ## System Requirements
